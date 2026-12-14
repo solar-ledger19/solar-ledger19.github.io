@@ -1,0 +1,879 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>盘丝洞pans官网_盘丝洞pans品牌首页_盘丝洞pans官网入口</title>
+<meta name="description" content="盘丝洞pans官网是盘丝洞pans品牌官方门户，提供品牌介绍、产品体系、活动资讯与社区互动入口，一站了解盘丝洞pans最新动态与服务。">
+<meta name="keywords" content="盘丝洞pans官网,盘丝洞pans,盘丝洞pans品牌,盘丝洞pans入口">
+<link rel="canonical" href="https://www.pans-official.example/">
+<meta property="og:title" content="盘丝洞pans官网_盘丝洞pans品牌首页_盘丝洞pans官网入口">
+<meta property="og:description" content="盘丝洞pans官网是盘丝洞pans品牌官方门户，提供品牌介绍、产品体系、活动资讯与社区互动入口。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --brand:#3d3b8e;
+    --brand-2:#6a5ae0;
+    --brand-3:#a68bff;
+    --accent:#ff6b8b;
+    --ink:#1f2033;
+    --ink-2:#4a4c66;
+    --muted:#7b7e99;
+    --bg:#f6f5fc;
+    --card:#ffffff;
+    --line:#e4e2f2;
+    --ok:#2e9e7e;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(61,59,142,.10);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover{color:var(--brand-2)}
+  a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+  h2{font-size:clamp(1.4rem,2.6vw,2rem);letter-spacing:.5px}
+  h3{font-size:clamp(1.1rem,1.8vw,1.25rem)}
+  p{margin:0 0 1em;color:var(--ink-2)}
+  .sec{padding:64px 0}
+  .sec-alt{background:#fff}
+  .eyebrow{
+    display:inline-block;font-size:.8rem;letter-spacing:2px;
+    color:var(--brand-2);font-weight:700;text-transform:uppercase;
+    background:rgba(106,90,224,.1);padding:4px 12px;border-radius:999px;margin-bottom:14px;
+  }
+  .lead{color:var(--muted);max-width:760px}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{display:flex;align-items:center;gap:18px;height:66px}
+  .logo{
+    font-weight:800;font-size:1.12rem;letter-spacing:.5px;
+    color:var(--brand);display:flex;align-items:center;gap:8px;white-space:nowrap;
+  }
+  .logo .dot{
+    width:22px;height:22px;border-radius:7px;
+    background:linear-gradient(135deg,var(--brand-2),var(--accent));
+    box-shadow:0 4px 10px rgba(106,90,224,.4);
+  }
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+  nav.main a{
+    display:block;padding:8px 12px;border-radius:10px;font-size:.94rem;
+    color:var(--ink-2);font-weight:500;transition:.2s;
+  }
+  nav.main a:hover,nav.main a.active{background:rgba(106,90,224,.1);color:var(--brand)}
+  .nav-actions{display:flex;gap:10px;align-items:center}
+  .btn{
+    border:0;cursor:pointer;font-family:inherit;font-size:.92rem;
+    padding:9px 18px;border-radius:999px;font-weight:600;transition:.2s;
+  }
+  .btn-primary{background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;box-shadow:0 8px 18px rgba(106,90,224,.3)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 22px rgba(106,90,224,.4)}
+  .btn-ghost{background:transparent;color:var(--brand);border:1.5px solid var(--line)}
+  .btn-ghost:hover{background:rgba(106,90,224,.08);border-color:var(--brand-3)}
+  .menu-toggle{
+    display:none;background:none;border:0;cursor:pointer;
+    width:42px;height:42px;border-radius:10px;color:var(--brand);font-size:1.5rem;
+    line-height:1;
+  }
+  .menu-toggle:hover{background:rgba(106,90,224,.1)}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(900px 420px at 12% -10%,rgba(166,139,255,.35),transparent 60%),
+      radial-gradient(700px 400px at 95% 10%,rgba(255,107,139,.22),transparent 60%),
+      linear-gradient(160deg,#f2f0ff,#ffffff 70%);
+    padding:76px 0 70px;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+  .hero h1{font-size:clamp(1.9rem,4vw,3rem);letter-spacing:.5px}
+  .hero h1 span{background:linear-gradient(120deg,var(--brand-2),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero .lead{font-size:1.05rem;color:var(--ink-2)}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
+  .hero-stats{display:flex;gap:34px;flex-wrap:wrap;margin-top:38px}
+  .hero-stats .n{font-size:1.6rem;font-weight:800;color:var(--brand)}
+  .hero-stats .t{font-size:.85rem;color:var(--muted)}
+  .hero-art{
+    position:relative;border-radius:26px;overflow:hidden;
+    box-shadow:var(--shadow);border:1px solid var(--line);
+  }
+  .hero-art img{width:100%;aspect-ratio:4/3.2;object-fit:cover}
+  .hero-badge{
+    position:absolute;left:18px;bottom:18px;background:rgba(255,255,255,.94);
+    border-radius:14px;padding:10px 16px;font-size:.86rem;font-weight:700;color:var(--brand);
+    box-shadow:0 8px 20px rgba(31,32,51,.15);
+  }
+
+  /* Cards / grid */
+  .grid{display:grid;gap:24px}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px;transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+  .card .ico{
+    width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+    background:linear-gradient(135deg,rgba(106,90,224,.16),rgba(255,107,139,.16));
+    font-size:1.25rem;margin-bottom:16px;
+  }
+  .card h3{margin-bottom:8px}
+  .card p{font-size:.94rem;margin:0}
+
+  /* Products */
+  .toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:26px}
+  .chip{
+    border:1.5px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:7px 16px;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;font-family:inherit;
+  }
+  .chip:hover{border-color:var(--brand-3);color:var(--brand)}
+  .chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+  .search{
+    margin-left:auto;display:flex;align-items:center;gap:8px;
+    border:1.5px solid var(--line);border-radius:999px;padding:6px 14px;background:#fff;
+  }
+  .search input{border:0;outline:0;font-family:inherit;font-size:.9rem;width:170px;background:transparent;color:var(--ink)}
+  .search input::placeholder{color:var(--muted)}
+  .prod-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+  .prod-card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+  .prod-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .prod-body h3{margin:0;font-size:1.08rem}
+  .prod-body p{font-size:.9rem;margin:0;flex:1}
+  .tag{display:inline-block;font-size:.75rem;color:var(--brand);background:rgba(106,90,224,.1);padding:3px 10px;border-radius:999px;font-weight:600;width:fit-content}
+  .prod-foot{display:flex;align-items:center;gap:12px;margin-top:10px;border-top:1px dashed var(--line);padding-top:12px}
+  .like-btn,.fav-btn{
+    background:none;border:0;cursor:pointer;font-family:inherit;font-size:.88rem;color:var(--muted);
+    display:inline-flex;align-items:center;gap:6px;padding:4px 8px;border-radius:8px;transition:.2s;
+  }
+  .like-btn:hover,.fav-btn:hover{background:rgba(106,90,224,.08);color:var(--brand)}
+  .like-btn.on{color:var(--accent);font-weight:700}
+  .fav-btn.on{color:var(--brand);font-weight:700}
+  .empty{text-align:center;color:var(--muted);padding:40px 0;grid-column:1/-1}
+
+  /* Timeline */
+  .timeline{position:relative;margin-top:20px;padding-left:8px}
+  .tl-item{position:relative;padding:0 0 28px 34px;border-left:2px solid var(--line)}
+  .tl-item:last-child{border-left-color:transparent;padding-bottom:0}
+  .tl-item::before{
+    content:"";position:absolute;left:-9px;top:4px;width:16px;height:16px;border-radius:50%;
+    background:#fff;border:3px solid var(--brand-2);
+  }
+  .tl-item .yr{font-weight:800;color:var(--brand);font-size:.95rem}
+  .tl-item p{margin:4px 0 0;font-size:.94rem}
+
+  /* FAQ */
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;cursor:pointer;font-family:inherit;
+    padding:18px 22px;font-size:1rem;font-weight:600;color:var(--ink);
+    display:flex;justify-content:space-between;align-items:center;gap:14px;transition:.2s;
+  }
+  .faq-q:hover{background:rgba(106,90,224,.05);color:var(--brand)}
+  .faq-q .ar{color:var(--brand-2);transition:transform .25s;font-size:1.1rem}
+  .faq-item.open .faq-q .ar{transform:rotate(180deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 22px}
+  .faq-item.open .faq-a{max-height:400px;padding-bottom:18px}
+  .faq-a p{margin:0;font-size:.94rem}
+
+  /* Stats band */
+  .band{
+    background:linear-gradient(135deg,var(--brand),#4b48ad 55%,var(--brand-2));
+    color:#fff;border-radius:24px;padding:48px 40px;display:grid;
+    grid-template-columns:repeat(4,1fr);gap:26px;text-align:center;box-shadow:var(--shadow);
+  }
+  .band .n{font-size:2rem;font-weight:800}
+  .band .t{font-size:.88rem;opacity:.85}
+
+  /* Community / interaction */
+  .note{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;
+    display:flex;flex-direction:column;gap:14px;
+  }
+  .note textarea{
+    width:100%;min-height:96px;resize:vertical;border:1.5px solid var(--line);border-radius:12px;
+    padding:12px 14px;font-family:inherit;font-size:.94rem;color:var(--ink);outline:0;
+  }
+  .note textarea:focus{border-color:var(--brand-3);box-shadow:0 0 0 3px rgba(166,139,255,.25)}
+  .note-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+    background:rgba(31,32,51,.94);color:#fff;padding:11px 22px;border-radius:999px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* Footer */
+  footer.site{
+    background:#22223a;color:#c9c9dd;padding:52px 0 26px;margin-top:0;
+  }
+  footer.site a{color:#d9d8ee}
+  footer.site a:hover{color:#fff}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px}
+  .foot-grid h4{color:#fff;font-size:.95rem;margin:0 0 14px;letter-spacing:.5px}
+  .foot-grid ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px;font-size:.9rem}
+  .foot-logo{font-weight:800;font-size:1.1rem;color:#fff;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+  .foot-logo .dot{width:20px;height:20px;border-radius:6px;background:linear-gradient(135deg,var(--brand-3),var(--accent))}
+  .copy{border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-top:18px;font-size:.82rem;color:#9a9ab5;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+  .top-btn{
+    position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:50%;
+    border:0;cursor:pointer;background:var(--brand);color:#fff;font-size:1.2rem;
+    box-shadow:0 10px 24px rgba(61,59,142,.4);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+  }
+  .top-btn.show{opacity:1;pointer-events:auto}
+  .top-btn:hover{background:var(--brand-2)}
+
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:34px}
+    .g3{grid-template-columns:repeat(2,1fr)}
+    .band{grid-template-columns:repeat(2,1fr);padding:40px 26px}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .sec{padding:46px 0}
+    .menu-toggle{display:block;margin-left:auto}
+    .nav-actions{display:none}
+    nav.main{
+      position:absolute;left:0;right:0;top:66px;background:#fff;border-bottom:1px solid var(--line);
+      display:none;padding:12px 20px 18px;box-shadow:0 14px 30px rgba(31,32,51,.1);
+    }
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:4px}
+    nav.main a{padding:10px 12px}
+    .g3,.g2{grid-template-columns:1fr}
+    .hero{padding:52px 0 46px}
+    .hero-stats{gap:22px}
+    .band{grid-template-columns:1fr 1fr;gap:20px}
+    .band .n{font-size:1.55rem}
+    .search{margin-left:0;width:100%}
+    .search input{width:100%}
+    .foot-grid{grid-template-columns:1fr}
+    .copy{flex-direction:column}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>盘丝洞pans官网</a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#brand">品牌</a></li>
+        <li><a href="#products">产品矩阵</a></li>
+        <li><a href="#scenes">使用场景</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost" href="#products">查看产品</a>
+      <button class="btn btn-primary" type="button" data-toast="已为您打开盘丝洞pans官网快捷入口提示">进入官网</button>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">盘丝洞pans · 官方门户</span>
+        <h1 id="heroTitle">盘丝洞pans官网：把灵感织成<span>触手可及的品牌体验</span></h1>
+        <p class="lead">盘丝洞pans官网是盘丝洞pans品牌对外展示与服务的第一窗口。这里汇聚品牌故事、产品矩阵、使用场景与最新资讯，让每一位访客都能在清晰的路径中，认识一个专注、克制又充满创造力的盘丝洞pans。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#products">浏览产品矩阵</a>
+          <a class="btn btn-ghost" href="#brand">了解品牌理念</a>
+        </div>
+        <div class="hero-stats">
+          <div><div class="n">12</div><div class="t">年品牌沉淀</div></div>
+          <div><div class="n">36+</div><div class="t">在售产品系列</div></div>
+          <div><div class="n">180万</div><div class="t">累计服务用户</div></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=80" alt="盘丝洞pans官网品牌主视觉：夜色中层叠的山峦与星光" loading="eager" width="1000" height="800">
+        <span class="hero-badge">盘丝洞pans 品牌主视觉</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brand -->
+  <section class="sec" id="brand" aria-labelledby="brandTitle">
+    <div class="wrap">
+      <span class="eyebrow">关于盘丝洞pans</span>
+      <h2 id="brandTitle">一个把细节做到极致的品牌</h2>
+      <p class="lead">盘丝洞pans相信，真正打动人的从来不是喧哗，而是那些被认真对待的细节。从材料选择到使用手感，从页面信息结构到服务响应速度，盘丝洞pans官网把品牌的这份坚持，完整地呈现在你面前。</p>
+      <div class="grid g3" style="margin-top:32px">
+        <article class="card">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>清晰的价值主张</h3>
+          <p>盘丝洞pans以“好用、耐看、可信赖”为核心准则，产品设计围绕真实使用场景展开，不追求参数堆砌，而是把每一次使用体验打磨到位。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◇</div>
+          <h3>稳定的品质体系</h3>
+          <p>从供应链筛选到出厂检验，盘丝洞pans建立了全流程的品质记录机制，关键环节可追溯，让每一件到达用户手中的产品都有据可依。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✧</div>
+          <h3>长期主义的服务</h3>
+          <p>盘丝洞pans官网提供产品说明、使用指引与售后通道，客服团队按优先级响应，让用户在与品牌相处的每个阶段都能被及时接住。</p>
+        </article>
+      </div>
+
+      <div class="timeline" style="margin-top:46px">
+        <div class="tl-item">
+          <div class="yr">2014 · 起点</div>
+          <p>盘丝洞pans完成首条产品线的设计与小批量验证，确立“细节优先”的研发方向。</p>
+        </div>
+        <div class="tl-item">
+          <div class="yr">2018 · 成型</div>
+          <p>品牌产品线扩展至生活与创作两大方向，盘丝洞pans官网第一版上线，建立统一的信息出口。</p>
+        </div>
+        <div class="tl-item">
+          <div class="yr">2022 · 升级</div>
+          <p>盘丝洞pans完成材料与工艺的第二轮迭代，服务网络覆盖更多城市，用户反馈通道全面开放。</p>
+        </div>
+        <div class="tl-item">
+          <div class="yr">2026 · 现在</div>
+          <p>盘丝洞pans官网全面改版，以更清晰的结构、更丰富的内容与更顺畅的交互呈现在你眼前。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="sec sec-alt" id="products" aria-labelledby="prodTitle">
+    <div class="wrap">
+      <span class="eyebrow">产品矩阵</span>
+      <h2 id="prodTitle">盘丝洞pans 在售系列一览</h2>
+      <p class="lead">按使用方向筛选，或直接输入关键词搜索。点击卡片下方的心形与收藏按钮，可以记录你感兴趣的产品条目。</p>
+
+      <div class="toolbar" role="group" aria-label="产品筛选">
+        <button class="chip on" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="life" type="button">生活系列</button>
+        <button class="chip" data-filter="studio" type="button">创作系列</button>
+        <button class="chip" data-filter="carry" type="button">随行系列</button>
+        <div class="search">
+          <label for="prodSearch" class="sr" style="position:absolute;left:-9999px">搜索产品</label>
+          <input id="prodSearch" type="search" placeholder="搜索产品名称或关键词…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid g3" id="prodGrid">
+        <article class="card prod-card" data-cat="life" data-name="丝语日用组合">
+          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=80" alt="盘丝洞pans丝语日用组合产品展示" loading="lazy" width="800" height="500">
+          <div class="prod-body">
+            <span class="tag">生活系列</span>
+            <h3>丝语日用组合</h3>
+            <p>面向日常使用的入门组合，讲究拿取顺手与收纳整洁，是盘丝洞pans用户选择最多的基础款。</p>
+            <div class="prod-foot">
+              <button class="like-btn" type="button" data-count="268">♥ <span>268</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card prod-card" data-cat="studio" data-name="洞见创作套装">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=80" alt="盘丝洞pans洞见创作套装使用场景" loading="lazy" width="800" height="500">
+          <div class="prod-body">
+            <span class="tag">创作系列</span>
+            <h3>洞见创作套装</h3>
+            <p>为内容创作者准备的组合方案，强调长时间使用的稳定感与桌面秩序，适合居家工作室场景。</p>
+            <div class="prod-foot">
+              <button class="like-btn" type="button" data-count="412">♥ <span>412</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card prod-card" data-cat="carry" data-name="随行轻量包">
+          <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80" alt="盘丝洞pans随行轻量包外观细节" loading="lazy" width="800" height="500">
+          <div class="prod-body">
+            <span class="tag">随行系列</span>
+            <h3>随行轻量包</h3>
+            <p>为通勤与短途出行设计，内部隔层按常用物品尺寸规划，取放动线经过多轮实测优化。</p>
+            <div class="prod-foot">
+              <button class="like-btn" type="button" data-count="189">♥ <span>189</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card prod-card" data-cat="life" data-name="蛛网收纳架">
+          <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=800&q=80" alt="盘丝洞pans蛛网收纳架家居布置" loading="lazy" width="800" height="500">
+          <div class="prod-body">
+            <span class="tag">生活系列</span>
+            <h3>蛛网收纳架</h3>
+            <p>结构灵感来自经纬交错的秩序感，模块可自由组合，适配书架、桌面与玄关多种位置。</p>
+            <div class="prod-foot">
+              <button class="like-btn" type="button" data-count="331">♥ <span>331</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card prod-card" data-cat="studio" data-name="灵丝笔记册">
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80" alt="盘丝洞pans灵丝笔记册内页书写效果" loading="lazy" width="800" height="500">
+          <div class="prod-body">
+            <span class="tag">创作系列</span>
+            <h3>灵丝笔记册</h3>
+            <p>纸张克重与翻页手感经过反复调整，适合记录灵感、会议要点与长期项目计划。</p>
+            <div class="prod-foot">
+              <button class="like-btn" type="button" data-count="257">♥ <span>257</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card prod-card" data-cat="carry" data-name="轻栖旅行杯">
+          <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=800&q=80" alt="盘丝洞pans轻栖旅行杯桌面摆放" loading="lazy" width="800" height="500">
+          <div class="prod-body">
+            <span class="tag">随行系列</span>
+            <h3>轻栖旅行杯</h3>
+            <p>为移动场景准备的饮水方案，密封结构与握持曲线兼顾，外出携带更省心。</p>
+            <div class="prod-foot">
+              <button class="like-btn" type="button" data-count="143">♥ <span>143</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <p class="empty" id="prodEmpty" hidden>没有找到匹配的盘丝洞pans产品，换个关键词试试。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scenes -->
+  <section class="sec" id="scenes" aria-labelledby="sceneTitle">
+    <div class="wrap">
+      <span class="eyebrow">使用场景</span>
+      <h2 id="sceneTitle">盘丝洞pans 如何融入日常</h2>
+      <p class="lead">同一个品牌，在不同空间里会有不同的表达。盘丝洞pans围绕真实的使用动线，把产品放进具体的生活节奏中检验。</p>
+      <div class="grid g2" style="margin-top:30px">
+        <article class="card" style="padding:0;overflow:hidden">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80" alt="盘丝洞pans产品在居家办公空间中的摆放" loading="lazy" width="900" height="600">
+          <div style="padding:22px 26px 26px">
+            <h3>居家办公：让桌面先安静下来</h3>
+            <p>盘丝洞pans的创作系列强调桌面秩序的建立。当常用工具都有固定的归位方式，注意力更容易回到手头的工作本身。</p>
+          </div>
+        </article>
+        <article class="card" style="padding:0;overflow:hidden">
+          <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=900&q=80" alt="盘丝洞pans随行系列在旅途中的使用" loading="lazy" width="900" height="600">
+          <div style="padding:22px 26px 26px">
+            <h3>短途出行：把熟悉感带在路上</h3>
+            <p>随行系列关注的是收纳效率与取用顺手。行李容量有限时，盘丝洞pans更在意每一件物品是否真的被用上。</p>
+          </div>
+        </article>
+      </div>
+      <div class="band" style="margin-top:42px">
+        <div><div class="n">98%</div><div class="t">用户复购推荐意愿</div></div>
+        <div><div class="n">24h</div><div class="t">工作日常规响应时长</div></div>
+        <div><div class="n">46</div><div class="t">城市服务覆盖</div></div>
+        <div><div class="n">7×12</div><div class="t">官网在线服务时段</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="sec sec-alt" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <span class="eyebrow">动态资讯</span>
+      <h2 id="newsTitle">盘丝洞pans 近期品牌动态</h2>
+      <p class="lead">从产品迭代到用户活动，盘丝洞pans官网持续记录品牌的每一次推进。</p>
+      <div class="grid g3" style="margin-top:30px">
+        <article class="card">
+          <span class="tag">产品</span>
+          <h3 style="margin-top:12px">创作系列完成第三轮手感调校</h3>
+          <p>盘丝洞pans研发团队针对长时间使用场景调整了产品边缘曲线与表面处理，反馈样本覆盖多个职业群体。</p>
+        </article>
+        <article class="card">
+          <span class="tag">活动</span>
+          <h3 style="margin-top:12px">线下体验点新增三座城市</h3>
+          <p>盘丝洞pans在更多城市设立可触摸的体验空间，访客可以现场感受产品细节，并与品牌顾问交流使用建议。</p>
+        </article>
+        <article class="card">
+          <span class="tag">服务</span>
+          <h3 style="margin-top:12px">官网产品说明页全面重写</h3>
+          <p>为降低理解成本，盘丝洞pans官网对全部产品说明进行结构化重写，补充尺寸、材质与适用场景信息。</p>
+        </article>
+        <article class="card">
+          <span class="tag">社区</span>
+          <h3 style="margin-top:12px">用户共创计划第二期启动</h3>
+          <p>盘丝洞pans开放新一轮产品建议征集，入选提案将在后续产品规划中被优先评估与讨论。</p>
+        </article>
+        <article class="card">
+          <span class="tag">品质</span>
+          <h3 style="margin-top:12px">全流程质检记录可追溯</h3>
+          <p>盘丝洞pans在关键生产环节增加批次记录，用户可通过服务通道查询对应产品的质检信息。</p>
+        </article>
+        <article class="card">
+          <span class="tag">品牌</span>
+          <h3 style="margin-top:12px">年度品牌手册发布</h3>
+          <p>手册系统整理了盘丝洞pans的设计准则、材料选择与长期规划，作为对外沟通的统一参照。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Community -->
+  <section class="sec" id="community" aria-labelledby="commTitle">
+    <div class="wrap">
+      <span class="eyebrow">互动社区</span>
+      <h2 id="commTitle">把使用感受留在这里</h2>
+      <p class="lead">盘丝洞pans官网希望成为双向沟通的入口。你的建议会被收集整理，并进入产品与服务的评估流程。</p>
+      <div class="grid g2" style="margin-top:28px">
+        <div class="note">
+          <h3 style="margin:0">写下你的反馈</h3>
+          <label for="noteInput" style="position:absolute;left:-9999px">反馈内容</label>
+          <textarea id="noteInput" placeholder="例如：希望随手系列增加一个更小的尺寸…"></textarea>
+          <div class="note-actions">
+            <button class="btn btn-primary" id="sendNote" type="button">提交反馈</button>
+            <button class="btn btn-ghost" id="copyLink" type="button">复制页面链接</button>
+            <button class="btn btn-ghost" id="shareBtn" type="button">分享给朋友</button>
+          </div>
+          <p style="margin:0;font-size:.85rem;color:var(--muted)">提交后将收到前端确认提示，反馈内容仅用于体验演示。</p>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0">来自用户的真实声音</h3>
+          <p>“盘丝洞pans的收纳架是我用过最不用操心的，安装说明清楚，模块组合也自由。”</p>
+          <p>“在官网查产品尺寸很方便，客服回复也给出了具体建议，不是套话。”</p>
+          <p>“创作系列用了一段时间，手感稳定，桌面终于不再乱。”</p>
+          <div style="display:flex;gap:12px;margin-top:16px;flex-wrap:wrap">
+            <button class="like-btn" type="button" data-count="96">♥ <span>96</span> 有用</button>
+            <button class="fav-btn" type="button">☆ 收藏本期</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec sec-alt" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <span class="eyebrow">常见问题</span>
+      <h2 id="faqTitle">关于盘丝洞pans官网的问答</h2>
+      <div style="margin-top:26px;max-width:860px">
+        <div class="faq-item">
+          <button class="faq-q" type="button">盘丝洞pans官网提供哪些信息？<span class="ar" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>盘丝洞pans官网集中展示品牌介绍、产品矩阵、使用场景、近期动态与服务说明，并提供反馈与咨询入口，方便访客在一处完成信息获取。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何选择适合自己的盘丝洞pans产品？<span class="ar" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以先按使用场景筛选：居家办公优先创作系列，日常起居优先生活系列，通勤出行优先随行系列。若仍不确定，可通过页面反馈入口描述你的使用习惯。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">盘丝洞pans产品的售后如何联系？<span class="ar" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>盘丝洞pans官网提供统一的服务通道入口，工作日会按问题优先级响应。建议在描述中附上购买渠道与产品名称，便于更快定位问题。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">网站上的产品信息会持续更新吗？<span class="ar" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>会。盘丝洞pans官网会随产品迭代同步更新说明文字与展示内容，重大调整会在动态资讯板块中发布简要说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">能否向盘丝洞pans提交产品建议？<span class="ar" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以。互动社区板块提供反馈入口，盘丝洞pans会定期整理用户建议，并在产品规划阶段作为参考依据之一。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section class="sec" id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <span class="eyebrow">加入我们</span>
+      <h2 id="joinTitle">与盘丝洞pans 一起把事情做好</h2>
+      <p class="lead">盘丝洞pans长期关注产品设计、内容运营与用户服务方向的人才。我们更看重对细节的耐心，以及对长期价值的判断。</p>
+      <div class="grid g3" style="margin-top:28px">
+        <article class="card">
+          <h3>产品设计</h3>
+          <p>参与从需求梳理到样机验证的完整流程，与供应链团队共同推进方案落地。</p>
+          <button class="btn btn-ghost" type="button" data-toast="产品设计岗位投递入口提示已展示" style="margin-top:14px">查看岗位</button>
+        </article>
+        <article class="card">
+          <h3>内容运营</h3>
+          <p>负责盘丝洞pans官网与官方内容渠道的信息组织，把复杂说明写清楚、写准确。</p>
+          <button class="btn btn-ghost" type="button" data-toast="内容运营岗位投递入口提示已展示" style="margin-top:14px">查看岗位</button>
+        </article>
+        <article class="card">
+          <h3>用户服务</h3>
+          <p>直接面对用户问题，整理反馈并推动内部改进，是品牌与用户之间的关键连接点。</p>
+          <button class="btn btn-ghost" type="button" data-toast="用户服务岗位投递入口提示已展示" style="margin-top:14px">查看岗位</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="dot" aria-hidden="true"></span>盘丝洞pans官网</div>
+        <p style="color:#a9a9c6;font-size:.9rem;max-width:300px">盘丝洞pans品牌官方门户，提供品牌介绍、产品矩阵、场景说明与互动反馈入口。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#brand">品牌介绍</a></li>
+          <li><a href="#products">产品矩阵</a></li>
+          <li><a href="#scenes">使用场景</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#community">意见反馈</a></li>
+          <li><a href="#join">加入我们</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注盘丝洞pans</h4>
+        <ul>
+          <li><a href="#news">品牌动态</a></li>
+          <li><a href="#community">用户共创</a></li>
+          <li><a href="#products">新品速览</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 盘丝洞pans官网 · 品牌内容展示示例</span>
+      <span>盘丝洞pans 保留对页面内容的最终解释与更新权利</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "盘丝洞pans",
+  "url": "https://www.pans-official.example/",
+  "description": "盘丝洞pans官网是盘丝洞pans品牌官方门户，提供品牌介绍、产品体系、活动资讯与社区互动入口。",
+  "foundingDate": "2014",
+  "slogan": "把灵感织成触手可及的体验",
+  "sameAs": [],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "盘丝洞pans官网",
+  "url": "https://www.pans-official.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.pans-official.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast buttons */
+  document.querySelectorAll('[data-toast]').forEach(function(btn){
+    btn.addEventListener('click', function(){ toast(btn.getAttribute('data-toast')); });
+  });
+
+  /* Product filtering */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#prodGrid .prod-card'));
+  var searchInput = document.getElementById('prodSearch');
+  var emptyTip = document.getElementById('prodEmpty');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeCat === 'all' || card.getAttribute('data-cat') === activeCat;
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var kwOk = kw === '' || name.indexOf(kw) !== -1 || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      activeCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Like / Favorite */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count') || '0', 10);
+      var on = btn.classList.toggle('on');
+      if(span){
+        span.textContent = on ? (base + 1) : base;
+      }else{
+        btn.textContent = on ? '♥ 已标记有用' : '♥ 有用';
+      }
+      if(on){ toast('已记录你的点赞'); }
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){ it.classList.remove('open'); });
+      if(!isOpen){ item.classList.add('open'); }
+    });
+  });
+
+  /* Feedback */
+  var noteInput = document.getElementById('noteInput');
+  document.getElementById('sendNote').addEventListener('click', function(){
+    var v = (noteInput.value || '').trim();
+    if(v.length < 5){
+      toast('请先写下至少 5 个字的反馈内容');
+      noteInput.focus();
+      return;
+    }
+    noteInput.value = '';
+    toast('反馈已提交，感谢你的建议');
+  });
+
+  /* Copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('页面链接已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* Share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: '盘丝洞pans官网', text: '盘丝洞pans品牌官方门户', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    }else{
+      toast('分享链接：' + window.location.href);
+    }
+  });
+
+  /* Back to top */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ topBtn.classList.add('show'); }
+    else{ topBtn.classList.remove('show'); }
+  }, { passive: true });
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* Nav active state on scroll */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
